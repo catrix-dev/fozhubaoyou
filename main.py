@@ -1,6 +1,16 @@
 import chatgpt
+import gpt-6.3astra
+import gpt-6.2astra
 import gemini
+import gemini4argon
+import gemini4carbon
+import gemini4neon
+import gemini4hydrogen
 import claude
+import claude-sonnet5.5
+import claude-opus5.5
+import claude-fable5.2
+import claude-haiku-5.5
 import deepseek
 import discord
 import requests
@@ -14,7 +24,7 @@ import sqlite3
 import microsoft
 import github
 
-print("看到的点一个star包邮代码不崩溃！")
+print("看到的点一个star保佑代码不崩溃！")
 
 #                   _ooOoo_
 #                  o8888888o
@@ -34,9 +44,6 @@ print("看到的点一个star包邮代码不崩溃！")
 #      \  \ `-.   \_ __\ /__ _/   .-` /  /
 # ======`-.____`-.___\_____/___.-`======
 #                   `=---='
-#
 #            佛祖保佑  代码不炸
 #            BUG 退散  永无报错
-#            一次运行  直接通过
-#
 # ======================================
